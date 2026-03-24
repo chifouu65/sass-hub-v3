@@ -43,6 +43,7 @@
     "@swc/core": "1.15.8",
     "@swc/helpers": "0.5.18",
     "@types/jest": "^30.0.0",
+    "@types/cookie-parser": "^1.4.8",
     "@types/node": "20.19.9",
     "@typescript-eslint/utils": "^8.40.0",
     "@vitest/coverage-v8": "~4.0.0",
@@ -80,8 +81,13 @@
     "@nestjs/jwt": "^11.0.0",
     "@nestjs/platform-express": "^11.0.0",
     "axios": "^1.6.0",
+    "cookie": "^0.7.2",
+    "cookie-parser": "^1.4.7",
+    "jose": "^5.9.3",
+    "redis": "^5.8.2",
     "reflect-metadata": "^0.1.13",
-    "rxjs": "~7.8.0"
+    "rxjs": "~7.8.0",
+    "uuid": "^9.0.1"
   },
   "workspaces": [
     "packages/*"
