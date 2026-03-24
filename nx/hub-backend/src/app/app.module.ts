@@ -7,10 +7,11 @@ import { AuthGuard } from './auth/auth.guard';
 import { AuthModule } from './auth/auth.module';
 import { CatalogModule } from './catalog/catalog.module';
 import { BillingModule } from './billing/billing.module';
+import { OAuthController } from './oauth.controller';
 
 @Module({
   imports: [JwtModule.register({}), AuthModule, CatalogModule, BillingModule],
-  controllers: [AppController],
+  controllers: [AppController, OAuthController],
   providers: [AppService, { provide: APP_GUARD, useClass: AuthGuard }],
 })
 export class AppModule {}

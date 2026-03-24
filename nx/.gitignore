@@ -51,3 +51,4 @@ Thumbs.db
 __screenshots__/
 
 vitest.config.*.timestamp*
+hub-backend/keys/

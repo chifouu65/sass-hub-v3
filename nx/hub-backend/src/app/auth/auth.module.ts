@@ -1,13 +1,11 @@
 import { Module } from '@nestjs/common';
 import { JwtModule } from '@nestjs/jwt';
-import { JwksService } from './jwks.service';
-import { AuthService } from './auth.service';
-import { AuthController } from './auth.controller';
+import { OAuthService } from './oauth.service';
 
 @Module({
   imports: [JwtModule.register({})],
-  controllers: [AuthController],
-  providers: [JwksService, AuthService],
-  exports: [JwksService, AuthService],
+  controllers: [],
+  providers: [OAuthService],
+  exports: [OAuthService],
 })
 export class AuthModule {}
