@@ -1,0 +1,47 @@
+<main class="layout">
+  <header>
+    <div class="brand">SaaS Hub</div>
+    <nav>
+      <a routerLink="/apps">Applications</a>
+      <a routerLink="/billing">Facturation</a>
+      <a routerLink="/account">Compte</a>
+    </nav>
+    <button class="primary">Se connecter</button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Plateforme multi-apps</p>
+      <h1>Pilote toutes tes apps SaaS au même endroit.</h1>
+      <p class="lede">
+        Authentification centralisée, abonnements et accès unifiés. Lance une app en un clic.
+      </p>
+      <div class="cta">
+        <button class="primary">Démarrer</button>
+        <button class="ghost">Voir les apps</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Apps disponibles</h3>
+      <ul>
+        <li *ngFor="let app of apps()">
+          <div>
+            <div class="name">{{ app.name }}</div>
+            <div class="tagline">{{ app.tagline }}</div>
+          </div>
+          <span class="pill">{{ app.plan }}</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card" *ngFor="let app of apps()">
+      <div class="pill subtle">{{ app.plan }}</div>
+      <h3>{{ app.name }}</h3>
+      <p>{{ app.tagline }}</p>
+      <button class="secondary">Ouvrir</button>
+    </article>
+  </section>
+</main>
+<router-outlet></router-outlet>
