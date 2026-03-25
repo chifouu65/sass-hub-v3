@@ -1,0 +1,27 @@
+/* Header isolated styles (used by <app-header />). */
+:host {
+  display: block;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+header a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: 700;
+}
+

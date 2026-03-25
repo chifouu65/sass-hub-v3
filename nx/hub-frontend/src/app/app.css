@@ -10,38 +10,6 @@
   padding: 1.25rem;
 }
 
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.auth-cta {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.auth-cta .pill {
-  margin-right: 0.25rem;
-}
-
-nav {
-  display: flex;
-  gap: 1rem;
-}
-
-a {
-  color: #2563eb;
-  text-decoration: none;
-}
-
-.brand {
-  font-weight: 700;
-}
-
 .hero {
   display: grid;
   grid-template-columns: 1.25fr 1fr;
