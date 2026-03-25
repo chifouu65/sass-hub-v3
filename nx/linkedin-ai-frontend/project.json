@@ -53,7 +53,8 @@
           "buildTarget": "linkedin-ai-frontend:build:production"
         },
         "development": {
-          "buildTarget": "linkedin-ai-frontend:build:development"
+          "buildTarget": "linkedin-ai-frontend:build:development",
+          "proxyConfig": "linkedin-ai-frontend/proxy.conf.json"
         }
       },
       "defaultConfiguration": "development"

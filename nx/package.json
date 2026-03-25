@@ -4,9 +4,9 @@
   "license": "MIT",
   "scripts": {
     "start:hub-frontend": "npm exec nx run hub-frontend:serve -- --port=4200",
-    "start:hub-backend": "npm exec nx run hub-backend:serve -- --port=4301",
+    "start:hub-backend": "npm exec nx run hub-backend:serve -- --port=4301 --inspect=false",
     "start:linkedin-frontend": "npm exec nx run linkedin-ai-frontend:serve -- --port=4300",
-    "start:linkedin-backend": "npm exec nx run linkedin-ai-backend:serve -- --port=4302",
+    "start:linkedin-backend": "npm exec nx run linkedin-ai-backend:serve -- --port=4302 --inspect=false",
     "start:hub": "npm-run-all -p start:hub-frontend start:hub-backend",
     "start:linkedin": "npm-run-all -p start:linkedin-frontend start:linkedin-backend",
     "start:all": "npm-run-all -p start:hub start:linkedin"

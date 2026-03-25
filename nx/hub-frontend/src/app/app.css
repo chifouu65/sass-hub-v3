@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+.layout {
+  font-family: Inter, Arial, sans-serif;
+  color: #111827;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.panel,
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+input {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+}
+
+button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.secondary {
+  background: #111827;
+  color: #fff;
+}
+
+.ghost {
+  border-color: #d1d5db;
+  background: #fff;
+}
+
+.pill {
+  display: inline-block;
+  background: #f3f4f6;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.8rem;
+}
+
+.subtle {
+  background: #e0e7ff;
+}
+
+ul {
+  padding-left: 1rem;
+}
+
+li {
+  margin-bottom: 0.6rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.tagline,
+.lede {
+  color: #6b7280;
+}
+
+pre {
+  margin-top: 0.75rem;
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 8px;
+  padding: 0.75rem;
+  overflow: auto;
+}

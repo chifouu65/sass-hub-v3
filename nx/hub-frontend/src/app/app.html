@@ -6,8 +6,41 @@
       <a routerLink="/billing">Facturation</a>
       <a routerLink="/account">Compte</a>
     </nav>
-    <button class="primary">Se connecter</button>
+    <button class="primary" (click)="loginWithPkce()" [disabled]="loading()">
+      {{ loading() ? 'Connexion...' : 'Se connecter' }}
+    </button>
   </header>
+
+  <section class="panel">
+    <h3>OAuth / PKCE Demo</h3>
+    <p>Teste rapidement le flux login, me, refresh et logout avec le hub backend.</p>
+    <div class="cta">
+      <input [value]="email()" (input)="email.set($any($event.target).value)" placeholder="Email" />
+      <input
+        [value]="password()"
+        (input)="password.set($any($event.target).value)"
+        placeholder="Mot de passe"
+        type="password"
+      />
+      <button class="secondary" (click)="loginWithPkce()" [disabled]="loading()">
+        Login PKCE
+      </button>
+      <button class="secondary" (click)="loadMe()" [disabled]="!isAuthenticated()">Me</button>
+      <button class="secondary" (click)="refreshAccessToken()" [disabled]="!isAuthenticated()">
+        Refresh
+      </button>
+      <button class="ghost" (click)="logout()">Logout</button>
+    </div>
+    @if (error()) {
+      <p class="pill">{{ error() }}</p>
+    }
+    @if (isAuthenticated()) {
+      <p class="pill subtle">Session active</p>
+    }
+    @if (mePayload()) {
+      <pre>{{ mePayload() | json }}</pre>
+    }
+  </section>
 
   <section class="hero">
     <div>
@@ -24,24 +57,28 @@
     <div class="panel">
       <h3>Apps disponibles</h3>
       <ul>
-        <li *ngFor="let app of apps()">
-          <div>
-            <div class="name">{{ app.name }}</div>
-            <div class="tagline">{{ app.tagline }}</div>
-          </div>
-          <span class="pill">{{ app.plan }}</span>
-        </li>
+        @for (app of apps(); track app.id) {
+          <li>
+            <div>
+              <div class="name">{{ app.name }}</div>
+              <div class="tagline">{{ app.tagline }}</div>
+            </div>
+            <span class="pill">{{ app.plan }}</span>
+          </li>
+        }
       </ul>
     </div>
   </section>
 
   <section class="grid">
-    <article class="card" *ngFor="let app of apps()">
-      <div class="pill subtle">{{ app.plan }}</div>
-      <h3>{{ app.name }}</h3>
-      <p>{{ app.tagline }}</p>
-      <button class="secondary">Ouvrir</button>
-    </article>
+    @for (app of apps(); track app.id) {
+      <article class="card">
+        <div class="pill subtle">{{ app.plan }}</div>
+        <h3>{{ app.name }}</h3>
+        <p>{{ app.tagline }}</p>
+        <button class="secondary">Ouvrir</button>
+      </article>
+    }
   </section>
 </main>
 <router-outlet></router-outlet>
