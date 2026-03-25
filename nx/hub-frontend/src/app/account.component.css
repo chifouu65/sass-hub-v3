@@ -1,0 +1,38 @@
+.account {
+  margin-top: 1rem;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+  margin-top: 0.75rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.payload {
+  margin-top: 0.75rem;
+}
+
+.status {
+  margin-top: 0.75rem;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+
