@@ -1,0 +1,89 @@
+.account {
+  margin-top: 1rem;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+  margin-top: 0.75rem;
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.cta input {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.45rem 0.65rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.pill {
+  display: inline-block;
+  background: #f3f4f6;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.8rem;
+}
+
+.subtle {
+  background: #e0e7ff;
+}
+
+.payload {
+  margin-top: 0.75rem;
+}
+
+.status {
+  margin-top: 0.75rem;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+
+.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.secondary {
+  background: #111827;
+  color: #fff;
+}
+
+.ghost {
+  border-color: #d1d5db;
+  background: #fff;
+}
+
+button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+

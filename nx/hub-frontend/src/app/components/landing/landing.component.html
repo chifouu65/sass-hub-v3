@@ -1,0 +1,37 @@
+<section class="hero">
+  <div>
+    <p class="eyebrow">Plateforme multi-apps</p>
+    <h1>Pilote toutes tes apps SaaS au même endroit.</h1>
+    <p class="lede">Authentification centralisée, abonnements et accès unifiés. Lance une app en un clic.</p>
+    <div class="cta">
+      <button class="primary" type="button">Démarrer</button>
+      <button class="ghost" type="button">Voir les apps</button>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Apps disponibles</h3>
+    <ul>
+      @for (app of apps(); track app.id) {
+        <li>
+          <div>
+            <div class="name">{{ app.name }}</div>
+            <div class="tagline">{{ app.tagline }}</div>
+          </div>
+          <span class="pill">{{ app.plan }}</span>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="grid">
+  @for (app of apps(); track app.id) {
+    <article class="card">
+      <div class="pill subtle">{{ app.plan }}</div>
+      <h3>{{ app.name }}</h3>
+      <p>{{ app.tagline }}</p>
+      <button class="secondary" type="button">Ouvrir</button>
+    </article>
+  }
+</section>
+

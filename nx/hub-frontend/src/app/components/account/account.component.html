@@ -1,0 +1,47 @@
+<section class="account">
+  <h2>Compte</h2>
+
+  @if (loading()) {
+    <p class="muted">Chargement...</p>
+  } @else {
+    @if (isAuthenticated()) {
+      <div class="card">
+        <p class="pill subtle">{{ user()?.['email'] ?? 'Connecte' }}</p>
+        <pre class="payload">{{ user() | json }}</pre>
+        <div class="actions">
+          <button class="secondary" type="button" (click)="refreshAccessToken()">Refresh</button>
+          <button class="ghost" type="button" (click)="logout()">Logout</button>
+        </div>
+      </div>
+    } @else {
+      <div class="card">
+        <p class="muted">Connexion PKCE (demo)</p>
+        <div class="cta">
+          <input
+            [value]="email()"
+            (input)="email.set($any($event.target).value)"
+            placeholder="Email"
+            type="email"
+          />
+          <input
+            [value]="password()"
+            (input)="password.set($any($event.target).value)"
+            placeholder="Mot de passe"
+            type="password"
+          />
+          <button class="primary" type="button" (click)="loginWithPkce()">
+            Login PKCE
+          </button>
+          <button class="secondary" type="button" (click)="restoreAccount()">
+            Restaurer session
+          </button>
+        </div>
+      </div>
+    }
+  }
+
+  @if (error()) {
+    <p class="status error">{{ error() }}</p>
+  }
+</section>
+
