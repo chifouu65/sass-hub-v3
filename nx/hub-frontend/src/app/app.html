@@ -6,9 +6,23 @@
       <a routerLink="/billing">Facturation</a>
       <a routerLink="/account">Compte</a>
     </nav>
-    <button class="primary" (click)="loginWithPkce()" [disabled]="loading()">
-      {{ loading() ? 'Connexion...' : 'Se connecter' }}
-    </button>
+    <div class="auth-cta">
+      @if (isAuthenticated()) {
+        <span class="pill subtle">
+          {{ mePayload()?.['email'] ?? 'Compte' }}
+        </span>
+        <button class="secondary" type="button" (click)="refreshAccessToken()" [disabled]="loading()">
+          {{ loading() ? '...' : 'Refresh' }}
+        </button>
+        <button class="ghost" type="button" (click)="logout()" [disabled]="loading()">
+          Logout
+        </button>
+      } @else {
+        <button class="primary" (click)="loginWithPkce()" [disabled]="loading()">
+          {{ loading() ? 'Connexion...' : 'Se connecter' }}
+        </button>
+      }
+    </div>
   </header>
 
   <section class="panel">

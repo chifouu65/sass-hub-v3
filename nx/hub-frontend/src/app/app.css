@@ -18,6 +18,16 @@ header {
   margin-bottom: 1rem;
 }
 
+.auth-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.auth-cta .pill {
+  margin-right: 0.25rem;
+}
+
 nav {
   display: flex;
   gap: 1rem;
